@@ -86,7 +86,7 @@ The slide potentiometer features two mounting holes designed to be directly self
 
 ![screw.jpg](documentation/screw.jpg)
 
-## Reference
+## References
 - [LM358 Datasheet](https://www.lcsc.com/datasheet/C5423.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.3.xh&lcsc_vid=RFNfUAVSFAAMUgJXRlgPBV0AFVNaAVRXFlcNVgIEE1YxVlNRTlBWVVVTT1lbXjsOAxUeFF5JWBYZEEoKFBINSQcJGk4%3D)
 - [LM2596S Datasheet](https://www.lcsc.com/datasheet/C347423.pdf?spm=wm.sxq.inf.ggs___wm.fly.bg.1.xh&lcsc_vid=RFNfUAVSFAAMUgJXRlgPBV0AFVNaAVRXFlcNVgIEE1YxVlNRTlBWVVdUQFZdVDsOAxUeFF5JWBYZEEoKFBINSQcJGk4dAgUUFAk%3D)
 - [78L12 Datasheet](https://www.lcsc.com/datasheet/C5337208.pdf)
